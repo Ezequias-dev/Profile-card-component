@@ -1,6 +1,87 @@
-/* RESET */
+/* == RESET == */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+}
+
+:root {
+  /* == COLORS == */
+
+  /* White */
+  --white: #fff;
+
+  /* Gray */
+  --gray-500: #6b7082;
+  --gray-100: #e8e9ec;
+
+  /* Blue */
+  --blue-600: #19a1ae;
+  --blue-400: #41cbd3;
+
+  /* Navy */
+  --navy-950: #2e3349;
+
+  /* Gradient */
+  --gradient-1: linear-gradient(180deg, rgba(9, 137, 180, 0) 0%, rgba(83, 255, 238, 1) 100%);
+
+  /* == SPACING == */
+  --spacing-100: 8px;
+  --spacing-200: 16px;
+  --spacing-300: 24px;
+  --spacing-700: 56px;
+
+  /* == TYPOGRAPHY == */
+  
+  /* Font Family */
+  --ff-base: "Kumbh Sans", sans-serif;
+
+  /* Font Sizes */
+  --fs-preset-1-bold: 18px;
+  --fs-preset-1-regular: 18px;
+  --fs-preset-2: 14px;
+  --fs-preset-3: 10px;
+
+  /* Font Weights */
+  --fw-bold: 700;
+  --fw-regular: 400;
+
+  /* Line Heights */
+  --lh-normal: 125%;
+
+  /* Letter Spacing */
+  --ls-normal: 0px;
+  --ls-larger: 1.5px;
+}
+
+.preset-1-bold {
+  font-family: var(--ff-base);
+  font-size: var(--fs-preset-1-bold);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-normal);
+  letter-spacing: var(--ls-normal);
+}
+
+.preset-1-regular {
+  font-family: var(--ff-base);
+  font-size: var(--fs-preset-1-regular);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-normal);
+  letter-spacing: var(--ls-normal);
+}
+
+.preset-3 {
+  font-family: var(--ff-base);
+  font-size: var(--fs-preset-2);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-normal);
+  letter-spacing: var(--ls-normal);
+}
+
+.preset-4 {
+  font-family: var(--ff-base);
+  font-size: var(--fs-preset-3);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-normal);
+  letter-spacing: var(--ls-larger);
 }
